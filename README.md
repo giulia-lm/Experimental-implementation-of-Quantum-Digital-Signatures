@@ -2,7 +2,7 @@
 This implementation is based on ["Experimental demonstration of quantum digital signatures using phase-encoded coherent states of light"](https://www.nature.com/articles/ncomms2172#Abs1), which proposes an experimental quantum signature system using phase-coded coherent state interference. 
 
 ## Description
-Thi project simulates the protocol proposed in the paper using photonic quantum computing tools. It includes the preparation of coherent states, their distribution to recipients, interference through a multiport, and verification under different conditions (honest or dishonest sender). The results illustrate the robustness of the protocol and its potential for secure quantum communication.
+This project simulates the protocol proposed in the paper using photonic quantum computing tools. It includes the preparation of coherent states, their distribution to recipients, interference through a multiport, and verification under different conditions (honest or dishonest sender). The results illustrate the robustness of the protocol and its potential for secure quantum communication.
 
 ## Getting Started
 
